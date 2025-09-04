@@ -1,0 +1,21 @@
+employee_id,experience_years,performance_rating,training_score,department,education_level,salary,promotion_eligible
+1,5,3,78,HR,Bachelors,45000,0
+2,10,4,85,Finance,Masters,72000,1
+3,3,2,60,IT,High School,38000,0
+4,8,5,92,Sales,Masters,95000,1
+5,15,4,88,Marketing,PhD,110000,1
+6,7,3,70,IT,Bachelors,56000,0
+7,2,2,55,HR,High School,33000,0
+8,12,5,95,Finance,Masters,102000,1
+9,6,3,73,Sales,Bachelors,60000,0
+10,9,4,80,Marketing,Masters,85000,1
+11,4,2,65,IT,Bachelors,42000,0
+12,11,5,90,Finance,PhD,98000,1
+13,14,4,87,Sales,Masters,105000,1
+14,1,1,50,HR,High School,31000,0
+15,13,5,93,Marketing,PhD,115000,1
+16,5,3,75,IT,Bachelors,47000,0
+17,16,4,89,Finance,Masters,112000,1
+18,7,3,72,Sales,Bachelors,59000,0
+19,2,2,58,HR,High School,34000,0
+20,10,4,84,Marketing,Masters,91000,1
